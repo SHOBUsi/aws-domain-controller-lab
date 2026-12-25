@@ -1,0 +1,13 @@
+# Keys and connection files: never commit these
+*.pem
+*.ppk
+*.key
+*.rdp
+.env
+credentials*
+
+# Office and OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
