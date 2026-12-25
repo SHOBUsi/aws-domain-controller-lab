@@ -12,18 +12,7 @@ A hands-on lab by Soriful Islam Shoaib: building an Active Directory domain cont
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    PC["My PC"] -->|"RDP, TCP 3389"| IGW["Internet gateway"]
-    subgraph VPC["AD-Lab-VPC"]
-        IGW --> SG
-        subgraph Subnet["Public subnet (0.0.0.0/0 to internet gateway)"]
-            subgraph SG["DC01-SG: RDP from my IP only"]
-                DC["DC01<br/>Windows Server 2022<br/>AD DS + DNS<br/>10.0.128.10"]
-            end
-        end
-    end
-```
+![Architecture diagram: My PC connects over RDP on TCP 3389 through the internet gateway to DC01, inside the DC01-SG security group, public subnet and AD-Lab-VPC](docs/images/architecture.svg)
 
 ## Environment
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">AWS domain controller lab architecture</title>
+<desc id="d">My PC connects by RDP on TCP 3389 through the internet gateway to DC01, inside the DC01-SG security group, a public subnet and AD-Lab-VPC.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="360" rx="12" fill="#ffffff"/>
+<rect x="300" y="24" width="676" height="312" rx="10" fill="#fbfdff" stroke="#0969da" stroke-width="1.5" />
+<text x="316" y="49" font-size="14" font-weight="600" fill="#0969da">AD-Lab-VPC</text>
+<rect x="530" y="66" width="424" height="248" rx="10" fill="#f6fff8" stroke="#1a7f37" stroke-width="1.5" />
+<text x="546" y="91" font-size="14" font-weight="600" fill="#1a7f37">Public subnet (0.0.0.0/0 to internet gateway)</text>
+<rect x="554" y="108" width="376" height="184" rx="10" fill="#fffdf0" stroke="#9a6700" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="570" y="133" font-size="14" font-weight="600" fill="#9a6700">DC01-SG: RDP from my IP only</text>
+<rect x="24" y="168" width="130" height="64" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="89.0" y="205.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">My PC</text>
+<rect x="324" y="168" width="176" height="64" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="412.0" y="205.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">Internet gateway</text>
+<rect x="622" y="148" width="240" height="122" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="742.0" y="184.0" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">DC01</text>
+<text x="742.0" y="206.0" text-anchor="middle" font-size="14" fill="#424a53">Windows Server 2022</text>
+<text x="742.0" y="226.0" text-anchor="middle" font-size="14" fill="#424a53">AD DS + DNS</text>
+<text x="742.0" y="246.0" text-anchor="middle" font-size="14" fill="#424a53">10.0.128.10</text>
+<line x1="154" y1="200" x2="321" y2="200" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+<text x="239.0" y="188" text-anchor="middle" font-size="13" fill="#424a53">RDP, TCP 3389</text>
+<line x1="500" y1="200" x2="619" y2="200" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+</svg>
